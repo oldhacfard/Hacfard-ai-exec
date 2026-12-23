@@ -8,4 +8,4 @@ FetchContent_Declare(luau GIT_REPOSITORY https://github.com/luau-lang/luau.git G
 FetchContent_MakeAvailable(luau)
 add_library(oldhacfard SHARED native-lib.cpp)
 find_library(log-lib log)
-target_link_libraries(oldhacfard PRIVATE Luau.VM ${log-lib})
+target_link_libraries(oldhacfard PRIVATE Luau.VM Luau.Compiler ${log-lib})
